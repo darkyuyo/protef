@@ -24,16 +24,14 @@ export function PaymentBanner() {
   const pathname = usePathname();
   if (pathname === "/contacto") return null;
   return (
-    <div className="border-b-4 border-nav bg-gold text-nav">
-      <div className="container-protef flex flex-col items-center justify-center gap-2 py-3 text-center sm:flex-row sm:gap-3">
-        <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-nav text-gold">
-          <CreditCard className="h-5 w-5" aria-hidden="true" />
-        </span>
-        <p className="text-base font-extrabold sm:text-lg">
+    <div className="border-b-2 border-nav bg-gold text-nav">
+      <div className="container-protef flex items-center justify-center gap-2 py-1.5 text-center">
+        <CreditCard className="h-4 w-4 shrink-0" aria-hidden="true" />
+        <p className="text-xs leading-snug font-bold sm:text-sm">
           Aceptamos transferencia bancaria, tarjetas de débito y crédito{" "}
           <span className="font-semibold">
             con link de pago de{" "}
-            <span className="rounded-md bg-nav px-2 py-0.5 font-extrabold whitespace-nowrap text-white">
+            <span className="rounded bg-nav px-1.5 py-px font-extrabold whitespace-nowrap text-white">
               Mercado Pago
             </span>
           </span>
